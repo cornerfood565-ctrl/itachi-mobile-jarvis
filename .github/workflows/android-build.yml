@@ -19,6 +19,7 @@ permissions:
 jobs:
   build:
     name: Build debug APK
+    if: ${{ hashFiles('android/app/build.gradle.kts') != '' }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout source
